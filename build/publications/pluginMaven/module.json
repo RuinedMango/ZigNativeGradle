@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ruinedmango",
+    "module": "lib",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lib-1.0.0.jar",
+          "url": "lib-1.0.0.jar",
+          "size": 5332,
+          "sha512": "ab772a5ce44354664e38701e4d391a1c1c7e46fa230e4a658afa339404fbe848b02dd75f1f44ec3feacd14268c29e629e475a6eb89c347790a50d22d2dcc5db5",
+          "sha256": "7c69ba2f479c201b037a5c11f916c20fdef6f6c39366ee565dd71f99e16fef49",
+          "sha1": "79eccd7ac19e64e3424bd3eb73de55569f78c162",
+          "md5": "b19113d2e652e5b89ed8ce80fdcd5af4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lib-1.0.0.jar",
+          "url": "lib-1.0.0.jar",
+          "size": 5332,
+          "sha512": "ab772a5ce44354664e38701e4d391a1c1c7e46fa230e4a658afa339404fbe848b02dd75f1f44ec3feacd14268c29e629e475a6eb89c347790a50d22d2dcc5db5",
+          "sha256": "7c69ba2f479c201b037a5c11f916c20fdef6f6c39366ee565dd71f99e16fef49",
+          "sha1": "79eccd7ac19e64e3424bd3eb73de55569f78c162",
+          "md5": "b19113d2e652e5b89ed8ce80fdcd5af4"
+        }
+      ]
+    }
+  ]
+}
